@@ -1,0 +1,21 @@
+{
+  "conferido_em": "2026-12-29",
+  "fonte": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+  "unidade": "US$ por milhao de tokens: [entrada, cache 5 min, cache 1 h, leitura do cache, saida]",
+  "observacao": "rapido = multiplicador do modo rapido. longo = preco quando o pedido passa de 100 mil tokens.",
+  "modelos": {
+    "claude-fable-5-2":  { "p": [8, 10, 16, 0.20, 40], "rapido": 2 },
+    "claude-fable-5-1":  { "p": [10, 12.5, 20, 0.25, 50] },
+    "claude-fable-5":    { "p": [10, 12.5, 20, 1, 50] },
+    "claude-opus-5-6":   { "p": [4, 5, 8, 0.20, 20], "rapido": 2 },
+    "claude-opus-5-5":   { "p": [4, 5, 8, 0.20, 20], "rapido": 2 },
+    "claude-opus-5":     { "p": [5, 6.25, 10, 0.50, 25], "rapido": 2 },
+    "claude-opus-4":     { "p": [5, 6.25, 10, 0.50, 25] },
+    "claude-sonnet-5-6": { "p": [2, 2.5, 4, 0.10, 10] },
+    "claude-sonnet-5-5": { "p": [2, 2.5, 4, 0.10, 10] },
+    "claude-sonnet-5":   { "p": [2, 2.5, 4, 0.20, 10] },
+    "claude-sonnet-4":   { "p": [3, 3.75, 6, 0.30, 15] },
+    "claude-haiku-5-5":  { "p": [0.10, 0.125, 0.20, 0.01, 0.50], "longo": [0.50, 0.625, 1, 0.05, 2.50] },
+    "claude-haiku-4-5":  { "p": [1, 1.25, 2, 0.10, 5] }
+  }
+}
