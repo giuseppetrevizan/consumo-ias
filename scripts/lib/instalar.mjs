@@ -6,7 +6,8 @@ import { arq, CASA, config, gravar, gravarJson, lerJson, PASTA_CLAUDE, RAIZ, WIN
 import { Falha } from './qwen.mjs';
 
 const SETTINGS = path.join(PASTA_CLAUDE, 'settings.json');
-const MEU = /consumo-ias[\\/]+scripts[\\/]+consumo/;
+// reconhece pelo programa e pelo comando, porque a pasta pode ter outro nome (ex.: o ZIP do GitHub)
+const MEU = /[\\/]scripts[\\/]+consumo(?:\.mjs)?"? (?:coletar|aviso|fecho)\b/;
 const TAREFA = 'Consumo das IAs';
 
 function comando(resto) {
